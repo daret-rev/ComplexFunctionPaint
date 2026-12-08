@@ -6,7 +6,7 @@ from matplotlib import pyplot as plt
 
 
 def function(z):
-    return z**2
+    return np.arcsin(z)
 
 scale = 10
 
